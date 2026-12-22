@@ -1,0 +1,6 @@
+Podfile
+pubspec.lock
+.idea/
+.openidea/
+
+build/
